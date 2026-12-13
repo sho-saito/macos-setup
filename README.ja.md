@@ -127,14 +127,16 @@ Homebrewインストールがドキュメントに記載されているアプリ
 3. 1Password
 4. Visual Studio Code
 5. Claude Desktop
-6. Notion
-7. Notion Calendar
-8. Toggl Track
-9. Slack
-10. Firefox
-11. Applications（フォルダ）
-12. Apps
-13. System Settings
+6. ChatGPT
+7. Notion
+8. Notion Calendar
+9. Mail
+10. Toggl Track
+11. Slack
+12. Firefox
+13. Applications（フォルダ）
+14. Apps
+15. System Settings
 
 ## BetterTouchTool設定
 
