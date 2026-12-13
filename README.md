@@ -73,9 +73,9 @@ ansible-playbook setup.yml --ask-become-pass
 ### Applications
 
 - **Microsoft Office** (Word, Excel, PowerPoint) + **Toggl Track** + **Slack** - via Mac App Store
-- **1Password**, **Kiro CLI**, **Claude Desktop** - via Homebrew Cask
+- **1Password**, **Kiro CLI**, **Claude Desktop**, **GitHub Desktop** - via Homebrew Cask
 - **Vivaldi**, **Google Chrome**, **Firefox**, **Discord**, **ChatGPT**, **Notion**, **Notion Calendar**, **Docker**, **DeepL** - via DMG download
-- **Visual Studio Code**, **Setapp** - via ZIP download
+- **Visual Studio Code**, **GitHub Copilot app**, **Setapp** - via ZIP download
 
 ### Configuration Files
 
@@ -100,11 +100,11 @@ Applications installed through the App Store:
 
 - Microsoft Office suite, Toggl Track, Slack
 
-### 3. Homebrew Cask (Official Support Confirmed)
+### 3. Homebrew Cask
 
-Applications that officially support Homebrew installation:
+Applications with documented Homebrew installation:
 
-- 1Password, Kiro CLI, Claude Desktop
+- 1Password, Kiro CLI, Claude Desktop, GitHub Desktop
 
 ### 4. Official .dmg Downloads
 
@@ -115,6 +115,7 @@ Applications without official Homebrew support:
 ### 5. Other Installation Methods
 
 - Visual Studio Code (zip download)
+- GitHub Copilot app (architecture-specific zip download)
 - Setapp (zip download with installer app)
 
 ## Dock Configuration

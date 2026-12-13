@@ -42,6 +42,7 @@
           - kiro-cli
           - claude
           - copilot-cli
+          - github
         state: present
       ignore_errors: yes
       tags: ci_test
@@ -83,6 +84,7 @@
         {% if item.open is defined %}open "/Applications/{{ item.app_name }}"{% endif %}
       loop:
         - {name: "VSCode", url: "https://update.code.visualstudio.com/latest/darwin-universal/stable", app_name: "Visual Studio Code.app"}
+        - {name: "GitHub Copilot", url: "https://github.com/github/app/releases/latest/download/GitHub-Copilot-darwin-{{ 'arm64' if ansible_facts['architecture'] == 'arm64' else 'x64' }}.zip", app_name: "GitHub Copilot.app"}
         - {name: "Setapp", url: "https://go.setapp.com/download/client", app_name: "Install Setapp.app", open: true}
       tags: ci_test
         
