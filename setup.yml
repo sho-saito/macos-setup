@@ -42,6 +42,7 @@
           - kiro-cli
           - claude
           - copilot-cli
+          - github
         state: present
       ignore_errors: yes
       tags: ci_test
@@ -83,6 +84,7 @@
         {% if item.open is defined %}open "/Applications/{{ item.app_name }}"{% endif %}
       loop:
         - {name: "VSCode", url: "https://update.code.visualstudio.com/latest/darwin-universal/stable", app_name: "Visual Studio Code.app"}
+        - {name: "GitHub Copilot", url: "https://github.com/github/app/releases/latest/download/GitHub-Copilot-darwin-{{ 'arm64' if ansible_facts['architecture'] == 'arm64' else 'x64' }}.zip", app_name: "GitHub Copilot.app"}
         - {name: "Setapp", url: "https://go.setapp.com/download/client", app_name: "Install Setapp.app", open: true}
       tags: ci_test
         
@@ -98,15 +100,16 @@
         - {path: "/Applications/1Password.app", options: "--position 3"}
         - {path: "/Applications/Visual Studio Code.app", options: "--position 4"}
         - {path: "/Applications/Claude.app", options: "--position 5"}
-        - {path: "/Applications/Notion.app", options: "--position 6"}
-        - {path: "/Applications/Notion Calendar.app", options: "--position 7"}
-        - {path: "/System/Applications/Mail.app", options: "--position 8"}
-        - {path: "/Applications/Toggl Track.app", options: "--position 9"}
-        - {path: "/Applications/Slack.app", options: "--position 10"}
-        - {path: "/Applications/Firefox.app", options: "--position 11"}
-        - {path: "/Applications", options: "--view grid --display folder --sort name --position 12"}
-        - {path: "/System/Applications/Apps.app", options: "--position 13"}
-        - {path: "/System/Applications/System Settings.app", options: "--position 14"}
+        - {path: "/Applications/ChatGPT.app", options: "--position 6"}
+        - {path: "/Applications/Notion.app", options: "--position 7"}
+        - {path: "/Applications/Notion Calendar.app", options: "--position 8"}
+        - {path: "/System/Applications/Mail.app", options: "--position 9"}
+        - {path: "/Applications/Toggl Track.app", options: "--position 10"}
+        - {path: "/Applications/Slack.app", options: "--position 11"}
+        - {path: "/Applications/Firefox.app", options: "--position 12"}
+        - {path: "/Applications", options: "--view grid --display folder --sort name --position 13"}
+        - {path: "/System/Applications/Apps.app", options: "--position 14"}
+        - {path: "/System/Applications/System Settings.app", options: "--position 15"}
         
     - name: Check if BetterTouchTool is installed
       stat:

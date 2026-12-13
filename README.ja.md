@@ -73,9 +73,9 @@ ansible-playbook setup.yml --ask-become-pass
 ### アプリケーション
 
 - **Microsoft Office** (Word, Excel, PowerPoint) + **Toggl Track** + **Slack** - Mac App Store経由
-- **1Password**, **Kiro CLI**, **Claude Desktop** - Homebrew Cask経由
+- **1Password**, **Kiro CLI**, **Claude Desktop**, **GitHub Desktop** - Homebrew Cask経由
 - **Vivaldi**, **Google Chrome**, **Firefox**, **Discord**, **ChatGPT**, **Notion**, **Notion Calendar**, **Docker**, **DeepL** - DMGダウンロード経由
-- **Visual Studio Code**, **Setapp** - ZIPダウンロード経由
+- **Visual Studio Code**, **GitHub Copilotアプリ**, **Setapp** - ZIPダウンロード経由
 
 ### 設定ファイル
 
@@ -100,11 +100,11 @@ App Store経由でインストールするアプリケーション：
 
 - Microsoft Officeソフト群、Toggl Track、Slack
 
-### 3. Homebrew Cask（公式サポート確認済み）
+### 3. Homebrew Cask
 
-Homebrewインストールを公式にサポートしているアプリケーション：
+Homebrewインストールがドキュメントに記載されているアプリケーション：
 
-- 1Password、Kiro CLI、Claude Desktop
+- 1Password、Kiro CLI、Claude Desktop、GitHub Desktop
 
 ### 4. 公式.dmgダウンロード
 
@@ -115,6 +115,7 @@ Homebrewインストールを公式にサポートしているアプリケーシ
 ### 5. その他のインストール方法
 
 - Visual Studio Code（zipダウンロード）
+- GitHub Copilotアプリ（CPUアーキテクチャ別のzipダウンロード）
 - Setapp（インストーラーアプリ付きzipダウンロード）
 
 ## Dock設定
@@ -126,14 +127,16 @@ Homebrewインストールを公式にサポートしているアプリケーシ
 3. 1Password
 4. Visual Studio Code
 5. Claude Desktop
-6. Notion
-7. Notion Calendar
-8. Toggl Track
-9. Slack
-10. Firefox
-11. Applications（フォルダ）
-12. Apps
-13. System Settings
+6. ChatGPT
+7. Notion
+8. Notion Calendar
+9. Mail
+10. Toggl Track
+11. Slack
+12. Firefox
+13. Applications（フォルダ）
+14. Apps
+15. System Settings
 
 ## BetterTouchTool設定
 
